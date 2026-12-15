@@ -27,39 +27,61 @@
     <h2>Two-page summary:</h2>
       <a href=https://github.com/juliafinn9/juliafinn9.github.io/blob/main/Analysis_of_Russian_Orthographic_Reform_Letter_Change_in_Tyutcev_Poems.pdf>Analysis of Russian Orthographic Reform Letter Change in Tyutchev Poems</a>
     <h2>Current Project: Analysis of Russian Orthographic Reform Letter Change in Tyutchev Poems</h2>
-    <p><strong>Question:</strong> How can Russian poetry show how the Russian language has changed post orthographic reform?
-      How has the usage of <em>ъ</em> changed?</p>
-    <p><strong>Data:</strong> A collection of Russian poems by Tyutchev. I am comparing the 1913 and 2002 editions of the poems. </p>
-    I got my data from Russian Wikisource.
+    <p><strong>Question:</strong> The Russian language is a complicated language that has changed over time. I was interestd to see how Russian poetry can show how the Russian language has changed post orthographic reform?
+      As well as how has the usage of <em>ъ</em> (Russian hard sign) has changed?</p>
+    <p><strong>Data:</strong> A collection of six Russian poems by Tyutchev. I am comparing the 1913 and 2002 editions of the poems. I got my data from Russian Wikisource.
        <a href=https://en.wikisource.org/wiki/Author:Fyodor_Tyutchev>wikisource link</a>.</p>
+  
       <p><strong>Methods:</strong>
         <ul>
           <li> I collected and cleaned the data using Python. This made it easier to run analyses on.</li>
-          <li> With my cleaned data, I analyzed how many times the letters <em>ъ</em>, <em>ѣ</em>, <em>і</em>, <em>ѳ</em>, <em>ѵ</em>, <em>ф</em>, <em>е</em>, and <em>и</em> appeared in each edition of the poems.</li>
-          <li> With this information, I created a chart to visualize the usage of the letters, post and pre orthnographic reform.</li>
+          <li> With my cleaned data, I compared the amount of characters in each poem of the two editions.</li>
+          <li> I also analyzed how many times the letters <em>ъ</em>, <em>ѣ</em>, <em>і</em>, <em>ѳ</em>, <em>ѵ</em>, <em>ф</em>, <em>е</em>, and <em>и</em> appeared in each edition of the poems.</li>
+          <li> With this information, I created a chart to visualize the frequency of the letters, post and pre orthnographic reform.</li>
         </ul>
-    <p><strong>Preliminary results:</strong> I found how many times these letters appeared in each word in both editions of the poems. 
-        Historically, these letters were used differently or were removed/added before and after the orthnographic reform. I used Python to analyze the data. </p>
-
-    <table>
+      <p>Tools: Python, pandas, matplotlib, regular expressions</p>
+    <p><strong>Results:</strong> Total amount of characters in each poem in both editions.</p>
+<table>
       <tr>
-        <th>Letter</th>
+        <th>Poem</th>
         <th>1913</th>
         <th>2002</th>
       </tr>
-      <tr><td>ъ</td><td><em>124</em></td><td><em>0</em></td></tr>
-      <tr><td>ѣ</td><td><em>50</em></td><td><em>0</em></td></tr>
-      <tr><td>і</td><td><em>13</em></td><td><em>0</em></td></tr>
-      <tr><td>ѳ</td><td><em>1</em></td><td><em>0</em></td></tr>
-      <tr><td>ѵ</td><td><em>0</em></td><td><em>0</em></td></tr>
-      <tr><td>ф</td><td><em>0</em></td><td><em>1</em></td></tr>
-      <tr><td>е</td><td><em>131</em></td><td><em>187</em></td></tr>
-      <tr><td>и</td><td><em>121</em></td><td><em>137</em></td></tr>
-
+      <tr><td>ИМПЕРАТОРУ АЛЕКСАНДРУ II</td><td><em>897</em></td><td><em>842</em></td></tr>
+      <tr><td>НАПОЛЕОН</td><td><em>935</em></td><td><em>888</em></td></tr>
+      <tr><td>ВОСХОДЪ СОЛНЦА</td><td><em>345</em></td><td><em>329</em></td></tr>
+      <tr><td>ПОЛДЕНЬ</td><td><em>180</em></td><td><em>168</em></td></tr>
+      <tr><td>СОВРЕМЕННОЕ</td><td><em>1042</em></td><td><em>963</em></td></tr>
+      <tr><td>ОСЕННИЙ ВЕЧЕР</td><td><em>339</em></td><td><em>323</em></td></tr>
     </table>
 
-    <p>This data shows that <em>и</em> and <em>е</em> were used pre and post reform. While, the rest of the letters were used more strictly in their own period. </p>
-    
+        <p> In the table above, I am comparing the character counts for each poem across the two editions. This data shows that after the orthographic reform, the amount of letters per word were reduced. 
+          This is because one of the goals of the orthographic reform was to simplify the language. 
+        </p>
+   
+        <p><strong>Results:</strong> Frequency of target letters in each edition. </p>
+   
+    <section class="letter_chart">
+      <img src="letter_usage_comparison.png" alt="Bar chart comparing the percentage of target letters in the 1913 vs 2002 versions" style="max-width: 800px; width: 100%; height: auto;"> 
+        <p>This data shows that the usage of <em>ъ</em> changed drastically after the reform, this is due to a desire to cut down on redundancy, as it was consistently added after every word that ended with a hard consonant.
+          The letters <em>е</em> and <em>и</em> were used frequently before and after the orthographic reform. <em>ф</em> was also used in both periods, though it has a lower frequency rate than <em>е</em> and <em>и</em>.
+          The rest of the letters were used more frequently in their own period. </p>
+    </section>
+
+    <h2>What it means?</h2>
+    <p>The Russian orthographic reform caused many changes to the alphabet. It simplified the language by removing redundant or unnecessary letters. 
+      Through my analysis of comparing the target letter frequencies in the 1913 and 2002 editions of Tyutchev's poems, one can clearly see this change. 
+      It also shows how the letter <em>ъ</em> has been used drastically less frequent post-reform. This is because it is now a rare but meaningful letter used in modern Russian, rather than a redundancy.
+      These results matched what I expected to find as I was began the project. 
+    </p>
+    <p><strong>What my results can't tell you:</strong></p>
+      <ul>
+        <li> My results cannot tell you about the frequency of the letter <em>ѵ</em>. This is because <em>ѵ</em> was used predominantly in religious texts as it was used in words borrowed from the Greek.</li>
+        <li> My results also cannot show a proper rate of frequency for the letter <em>ѳ</em>, as it was used mostly in literary, academic or religious terminology.</li>
+      </ul>
+    <p><strong>Next steps:</strong></p>
+      <p> I would like to expand my dataset to include religious texts so that I may analyze the frequency of <em>ѵ</em> and <em>ѳ</em>. </p>
+
     <h2>What was the Russian Orthnographic Reform?</h2>
     <p>This video explains what the Russian orthnographic reform was and how it affected the alphabet.</p>
     <iframe class="video"
@@ -68,6 +90,13 @@
         allowfullscreen>
     </iframe>
 
+    <h2>The Full Project:</h2>
+    <p>Coding for the full project: <a href="https://github.com/juliafinn9/LIN_301/blob/main/course_project/project1_finn_julia.qmd">Component 1</a>
+    <a href="https://github.com/juliafinn9/LIN_301/blob/main/course_project/project2_finn_julia.qmd">Component 2</a>
+    <a href="https://github.com/juliafinn9/LIN_301/blob/main/course_project/project3_finn_julia..qmd">Component 3</a>
+    <a href="https://github.com/juliafinn9/LIN_301/blob/main/course_project/project5_finn_julia.qmd">Project 5</a>
+    </p>
+   
   </main>
 
   <footer>

@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{fontspec}
+\setmainfont{Liberation Serif} %Used AI to figure out which font and command I need to use Russian letters
+
+\title{Analysis of Russian Orthographic Reform Letter Change in Tyutcev Poems}
+\author{Julia Finn}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+\begin{abstract}
+    After the Russian Bolshevik Revolution, massive changes began to take place, including changes in the alphabet. I analyzed two editions of a collection of poems by the Russian poet, Tyutchev. The two editions were before (1913) and after (2002) the orthography reform. With this data, I conducted an analysis on the usage and frequency of specific letters between the two editions.
+\end{abstract}
+\section{Introduction}
+In 1917, the Bolsheviks revolted against Tsar Nicholas II and made drastic changes to the government and society. In an effort to remove all reminders of life under oppression, Russian linguists took this opportunity to simplify the Russian language. Several letters had become redundant or completely unused in contemporary society. Through my analysis, I expect to see drastic changes in letter usage and frequency. 
+\section{Data and Methods}
+I created my dataset from six poems by Russian poet, Tyutchev. I compared the 1913 and 2002 versions of these poems to compare letter frequency and usage. I collected and cleaned the data I got from Wikisource by using Python. This made it easier to run analyses on. I then:
+\begin{itemize}
+    \item Compared the amount of characters in each poem of the two editions.
+    \item Created a DataFrame using pandas to analyze the frequency of the letters ъ, ѣ, і, ѳ, ѵ, ф, е, and и in each edition of the poems.
+    \item Created a chart with matplotlib to visualize the frequency of the letters, before and after the orthographic reform.
+\end{itemize}
+
+\section{Results}
+My analyses revealed that there were very noticeable changes between the 1913 and 2002/2003 editions of the Tyutchev poems. 
+\subsection{Frequency of Letters}
+This figure shows that the usage of ъ changed drastically after the reform, this is due to a desire to cut down on redundancy, as it was consistently added after every word that ended with a hard consonant.
+The letters е and и were used frequently before and after the orthographic reform. ф was also used in both periods, though it has a lower frequency rate than е and и. The rest of the letters were used more frequently in their own period.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.90\textwidth]{letter_usage_comparison.png}
+  \caption{Frequency of Russian Letters.}
+  \label{fig:letter_frequency}
+\end{figure}
+
+\section{Discussion}
+The Russian orthographic reform caused many changes to the alphabet. It simplified the language by removing redundant or unnecessary letters. 
+Through my analysis of comparing the target letter frequencies in the 1913 and 2002 editions of Tyutchev's poems, one can clearly see this change. It also shows how the letter ъ has been used drastically less frequent post-reform. This is because it is now a rare but meaningful letter used in modern Russian, rather than a redundancy. 
+
+\textbf{Next steps:} I would like to expand my dataset to include religious texts so that I may analyze the frequency of ѵ and ѳ more adequately. 
+
+\end{document}
